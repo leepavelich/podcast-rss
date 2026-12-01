@@ -8,8 +8,8 @@
     <description>EconTalk: Conversations for the Curious is an award-winning weekly podcast hosted by Russ Roberts of Shalem College in Jerusalem and Stanford's Hoover Institution. The eclectic guest list includes authors, doctors, psychologists, historians, philosophers, economists, and more. Learn how the health care system really works, the serenity that comes from humility, the challenge of interpreting data, how potato chips are made, what it's like to run an upscale Manhattan restaurant, what caused the 2008 financial crisis, the nature of consciousness, the conflicts and history of the Middle East, and more. EconTalk has been taking the Monday out of Mondays since 2006.  All 1000+ episodes are available in the archive. Go to EconTalk.org for transcripts, related resources, and comments.</description>
     <copyright>Copyright 2006-2026</copyright>
     <language>en-us</language>
-    <pubDate>Mon, 23 Nov 2026 11:30:00 +0000</pubDate>
-    <lastBuildDate>Mon, 23 Nov 2026 11:30:12 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 11:30:00 +0000</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:11:01 +0000</lastBuildDate>
     <image>
       <link>https://simplecast.econtalk.org</link>
       <title>EconTalk</title>
@@ -36,6 +36,26 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Philosophy"/>
     </itunes:category>
+    <item>
+      <guid isPermaLink="false">d46f7de2-7124-4d81-a4cf-98e7233d86f3</guid>
+      <title>Teaching, Friendship, and the Gift of Attention (with Leon Kass)</title>
+      <description><![CDATA[<p>After more than three decades of teaching great books, educator and author <a href="https://www.encounterbooks.com/authors/leon-kass/?srsltid=AYCX9vKiT2C2v9dDsFbEXj0e7lOdGkG12_RCDg3RevNhbe-udT0q8urb" rel="noopener noreferrer">Leon Kass</a> learned from his former students that he and his wife Amy had been teaching something more: life itself. Kass joins EconTalk host <a href="https://www.econlib.org/library/About.html#roberts" rel="noopener noreferrer">Russ Roberts</a> to explore what happens in a great classroom that no AI can replicate: a shared world of inquiry where a student’s half-formed thought is received as a gift, and where students can become the best versions of themselves. Along the way, they discover how genuine attention makes a great classroom, a great friendship, and a great marriage.</p>]]></description>
+      <pubDate>Mon, 30 Nov 2026 11:30:00 +0000</pubDate>
+      <author>webmaster@econlib.org (EconTalk: Russ Roberts and Leon Kass)</author>
+      <link>https://www.econtalk.org/teaching-friendship-and-the-gift-of-attention-with-leon-kass/</link>
+      <content:encoded><![CDATA[<p>After more than three decades of teaching great books, educator and author <a href="https://www.encounterbooks.com/authors/leon-kass/?srsltid=AYCX9vKiT2C2v9dDsFbEXj0e7lOdGkG12_RCDg3RevNhbe-udT0q8urb" rel="noopener noreferrer">Leon Kass</a> learned from his former students that he and his wife Amy had been teaching something more: life itself. Kass joins EconTalk host <a href="https://www.econlib.org/library/About.html#roberts" rel="noopener noreferrer">Russ Roberts</a> to explore what happens in a great classroom that no AI can replicate: a shared world of inquiry where a student’s half-formed thought is received as a gift, and where students can become the best versions of themselves. Along the way, they discover how genuine attention makes a great classroom, a great friendship, and a great marriage.</p>]]></content:encoded>
+      <enclosure length="75249770" type="audio/mpeg" url="https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/78a131b3-43cc-4ece-aae4-2d348545fee8/group-item/d7fcebb9-be05-45ac-9f2c-4df843ce9390/128_default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL"/>
+      <itunes:title>Teaching, Friendship, and the Gift of Attention (with Leon Kass)</itunes:title>
+      <itunes:author>EconTalk: Russ Roberts and Leon Kass</itunes:author>
+      <itunes:image/>
+      <itunes:duration>01:18:04</itunes:duration>
+      <itunes:summary>After more than three decades of teaching great books, educator and author Leon Kass learned from his former students that he and his wife Amy had been teaching something more: life itself. Kass joins EconTalk host Russ Roberts to explore what happens in a great classroom that no AI can replicate: a shared world of inquiry where a student’s half-formed thought is received as a gift, and where students can become the best versions of themselves. Along the way, they discover how genuine attention makes a great classroom, a great friendship, and a great marriage.</itunes:summary>
+      <itunes:subtitle>After more than three decades of teaching great books, educator and author Leon Kass learned from his former students that he and his wife Amy had been teaching something more: life itself. Kass joins EconTalk host Russ Roberts to explore what happens in a great classroom that no AI can replicate: a shared world of inquiry where a student’s half-formed thought is received as a gift, and where students can become the best versions of themselves. Along the way, they discover how genuine attention makes a great classroom, a great friendship, and a great marriage.</itunes:subtitle>
+      <itunes:keywords>ai, classroom, education, freindship, great books, life, marriage, teaching</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1078</itunes:episode>
+    </item>
     <item>
       <guid isPermaLink="false">db9e323d-a776-4ee2-b16d-785d091c651c</guid>
       <title>Roland Fryer’s Relentless Search for Truth</title>
