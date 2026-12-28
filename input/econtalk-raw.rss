@@ -8,8 +8,8 @@
     <description>EconTalk: Conversations for the Curious is an award-winning weekly podcast hosted by Russ Roberts of Shalem College in Jerusalem and Stanford's Hoover Institution. The eclectic guest list includes authors, doctors, psychologists, historians, philosophers, economists, and more. Learn how the health care system really works, the serenity that comes from humility, the challenge of interpreting data, how potato chips are made, what it's like to run an upscale Manhattan restaurant, what caused the 2008 financial crisis, the nature of consciousness, the conflicts and history of the Middle East, and more. EconTalk has been taking the Monday out of Mondays since 2006.  All 1000+ episodes are available in the archive. Go to EconTalk.org for transcripts, related resources, and comments.</description>
     <copyright>Copyright 2006-2026</copyright>
     <language>en-us</language>
-    <pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
-    <lastBuildDate>Mon, 21 Dec 2026 11:30:15 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:30:10 +0000</lastBuildDate>
     <image>
       <link>https://simplecast.econtalk.org</link>
       <title>EconTalk</title>
@@ -36,6 +36,27 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Philosophy"/>
     </itunes:category>
+    <item>
+      <guid isPermaLink="false">20bb73b8-2c24-4540-9df3-cd2e45238cb9</guid>
+      <simplecast:episodeId>f9add502-c663-40a3-9185-e170f22820f0</simplecast:episodeId>
+      <title>The Future of Math (with David Bessis)</title>
+      <description><![CDATA[<p>Is mathematics as we know it dead? Mathematician David Bessis tells EconTalk's Russ Roberts that mathematics is about more than proving theorems. The conversation was recorded the day before Levent Alpöge, working with Claude, proved the Riemann Hypothesis. Bessis argues that mathematics needs to rebuild itself around intuition and meaning, the parts of math long seen as inferior to the virtuosity of proofs. He and Roberts also consider the place of young mathematicians in this new world, and what will remain of the human urge to wrestle with mathematical problems once AI has seemingly solved them all.</p>]]></description>
+      <pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
+      <author>webmaster@econlib.org (EconTalk: Russ Roberts and David Bessis)</author>
+      <link>https://www.econtalk.org/the-future-of-math-with-david-bessis/</link>
+      <content:encoded><![CDATA[<p>Is mathematics as we know it dead? Mathematician David Bessis tells EconTalk's Russ Roberts that mathematics is about more than proving theorems. The conversation was recorded the day before Levent Alpöge, working with Claude, proved the Riemann Hypothesis. Bessis argues that mathematics needs to rebuild itself around intuition and meaning, the parts of math long seen as inferior to the virtuosity of proofs. He and Roberts also consider the place of young mathematicians in this new world, and what will remain of the human urge to wrestle with mathematical problems once AI has seemingly solved them all.</p>]]></content:encoded>
+      <enclosure length="75596232" type="audio/mpeg" url="https://cdn.simplecast.com/media/audio/transcoded/14ea66f7-768f-433c-bff1-0b34ab517bf9/6fdba516-8381-43b0-b29f-59d05512b693/episodes/audio/group/dfbcb94e-12d2-4274-9ade-12648f50f14d/group-item/7b372b64-6aa0-489f-88ae-aad071c3bad2/128_default_tc.mp3?aid=rss_feed&amp;feed=wgl4xEgL"/>
+      <itunes:title>The Future of Math (with David Bessis)</itunes:title>
+      <itunes:author>EconTalk: Russ Roberts and David Bessis</itunes:author>
+      <itunes:image/>
+      <itunes:duration>01:18:26</itunes:duration>
+      <itunes:summary>Is mathematics as we know it dead? Mathematician David Bessis tells EconTalk's Russ Roberts that mathematics is about more than proving theorems. The conversation was recorded the day before Levent Alpöge, working with Claude, proved the Riemann Hypothesis. Bessis argues that mathematics needs to rebuild itself around intuition and meaning, the parts of math long seen as inferior to the virtuosity of proofs. He and Roberts also consider the place of young mathematicians in this new world, and what will remain of the human urge to wrestle with mathematical problems once AI has seemingly solved them all.</itunes:summary>
+      <itunes:subtitle>Is mathematics as we know it dead? Mathematician David Bessis tells EconTalk's Russ Roberts that mathematics is about more than proving theorems. The conversation was recorded the day before Levent Alpöge, working with Claude, proved the Riemann Hypothesis. Bessis argues that mathematics needs to rebuild itself around intuition and meaning, the parts of math long seen as inferior to the virtuosity of proofs. He and Roberts also consider the place of young mathematicians in this new world, and what will remain of the human urge to wrestle with mathematical problems once AI has seemingly solved them all.</itunes:subtitle>
+      <itunes:keywords>ai, david bessis, econtalk, liberty fund, math, mathematical problems, mathematics, numbers, russ roberts, solving problems</itunes:keywords>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1082</itunes:episode>
+    </item>
     <item>
       <guid isPermaLink="false">906bad70-66ff-4b46-b106-51fa771fc958</guid>
       <simplecast:episodeId>c104d06d-4f0f-4e99-b3cc-c88a63b32dcb</simplecast:episodeId>
